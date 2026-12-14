@@ -1,0 +1,439 @@
+/* Additions on top of the Nerfies index.css, shared by all /projects/* pages. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.home-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  font-size: 0.95rem;
+}
+
+.publication-venue-line {
+  margin-top: 0.5rem;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 600;
+  color: #555;
+}
+
+.link-block .button .hf-icon {
+  font-size: 1.1em;
+  line-height: 1;
+}
+
+.content figure {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.content figure img {
+  width: 100%;
+  height: auto;
+}
+
+.content figcaption {
+  font-size: 0.95rem;
+  color: #4a4a4a;
+  text-align: left;
+  margin-top: 0.5rem;
+}
+
+.content figcaption.is-centered {
+  text-align: center;
+}
+
+.subfigure-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  align-items: end;
+}
+
+.subfigure-grid figure {
+  margin: 0;
+}
+
+.subfigure-grid figcaption {
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+  .subfigure-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.side-by-side {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: end;
+}
+
+@media (max-width: 768px) {
+  .side-by-side {
+    grid-template-columns: 1fr;
+  }
+}
+
+.key-points {
+  margin-top: 1.5rem;
+}
+
+.key-points .key-point {
+  border-left: 4px solid hsl(204, 86%, 53%);
+  padding: 0.25rem 0 0.25rem 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.key-points .key-point h4 {
+  margin-bottom: 0.35rem;
+}
+
+.key-points .key-point p {
+  margin-bottom: 0;
+}
+
+/* Results table */
+.results-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 0.5rem;
+}
+
+.content table.results-table {
+  font-size: 0.85rem;
+  white-space: nowrap;
+  margin-bottom: 0;
+}
+
+.content table.results-table th,
+.content table.results-table td {
+  padding: 0.35em 0.6em;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.content table.results-table th:first-child,
+.content table.results-table td:first-child {
+  text-align: left;
+}
+
+.content table.results-table tr.group-row td {
+  font-style: italic;
+  color: #7a7a7a;
+  text-align: left;
+  border-bottom-width: 1px;
+  padding-top: 0.6em;
+}
+
+.content table.results-table tr.ours td {
+  background: rgba(50, 152, 220, 0.1);
+}
+
+.content table.results-table tr.ours td:first-child {
+  font-weight: 700;
+  color: #b40f20;
+}
+
+.table-note {
+  font-size: 0.85rem;
+  color: #7a7a7a;
+}
+
+pre.bibtex {
+  position: relative;
+  text-align: left;
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
+
+.copy-button {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+
+/* Dark mode fixes for elements the template does not cover. */
+html:has(body[data-theme='dark']) {
+  background-color: #23252f;
+}
+
+[data-theme='dark'] .content strong,
+[data-theme='dark'] .content table th,
+[data-theme='dark'] .title {
+  color: #f8f8f2;
+}
+
+[data-theme='dark'] .content figcaption,
+[data-theme='dark'] .publication-venue-line,
+[data-theme='dark'] .content table td {
+  color: #d8d8d2;
+}
+
+[data-theme='dark'] .content table td,
+[data-theme='dark'] .content table th {
+  border-color: #44475a;
+}
+
+[data-theme='dark'] .content table.results-table tr.ours td {
+  background: rgba(50, 152, 220, 0.18);
+}
+
+[data-theme='dark'] .content table.results-table tr.ours td:first-child {
+  color: #ff7b86;
+}
+
+[data-theme='dark'] .table-note,
+[data-theme='dark'] .content table.results-table tr.group-row td {
+  color: #a0a0a8;
+}
+
+[data-theme='dark'] .figure-panel {
+  background: #fff;
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+[data-theme='dark'] .footer {
+  background-color: #282a36;
+}
+
+[data-theme='dark'] .footer .content {
+  color: #d8d8d2;
+}
+
+/* ---- Narrative layout (motivation -> observation -> solution -> evidence) ---- */
+.tldr {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  background: rgba(50, 152, 220, 0.08);
+  border-left: 4px solid hsl(204, 86%, 53%);
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.abstract-box {
+  border: 1px solid #dbdbdb;
+  border-radius: 6px;
+  padding: 0.6rem 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.abstract-box summary {
+  cursor: pointer;
+  font-family: 'Google Sans', sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.abstract-box p {
+  margin-top: 0.75rem;
+  text-align: justify;
+}
+
+.content h2 {
+  margin-top: 3rem;
+  font-family: 'Google Sans', sans-serif;
+}
+
+.content h3 {
+  font-family: 'Google Sans', sans-serif;
+}
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-right: 0.6rem;
+  border-radius: 50%;
+  background: hsl(204, 86%, 53%);
+  color: #fff;
+  font-size: 1.1rem;
+  vertical-align: middle;
+}
+
+.issue-block {
+  margin: 1.5rem 0 2rem;
+}
+
+.issue-takeaway {
+  font-size: 1.05rem;
+}
+
+.subfigure-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+  .subfigure-grid.three {
+    grid-template-columns: 1fr;
+  }
+}
+
+.mapping {
+  margin: 1.5rem 0 1rem;
+}
+
+.mapping-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) auto minmax(0, 3fr);
+  gap: 0.75rem;
+  align-items: stretch;
+  margin-bottom: 0.75rem;
+}
+
+.mapping-problem,
+.mapping-solution {
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+}
+
+.mapping-problem {
+  background: rgba(180, 15, 32, 0.07);
+  border-left: 4px solid #b40f20;
+}
+
+.mapping-solution {
+  background: rgba(50, 152, 220, 0.08);
+  border-left: 4px solid hsl(204, 86%, 53%);
+}
+
+.mapping-problem p,
+.mapping-solution p {
+  margin: 0.25rem 0 0;
+  font-size: 0.95rem;
+}
+
+.mapping-label {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7a7a7a;
+}
+
+.mapping-arrow {
+  display: flex;
+  align-items: center;
+  font-size: 1.5rem;
+  color: #7a7a7a;
+}
+
+@media (max-width: 768px) {
+  .mapping-row {
+    grid-template-columns: 1fr;
+  }
+  .mapping-arrow {
+    justify-content: center;
+    transform: rotate(90deg);
+  }
+}
+
+[data-theme='dark'] .abstract-box {
+  border-color: #44475a;
+}
+
+[data-theme='dark'] .mapping-label,
+[data-theme='dark'] .mapping-arrow {
+  color: #a0a0a8;
+}
+
+[data-theme='dark'] .mapping-problem {
+  background: rgba(255, 123, 134, 0.1);
+  border-left-color: #ff7b86;
+}
+
+.subfigure-grid.three {
+  align-items: start;
+}
+
+/* Observation figures: equal-size cards so plots with different internal layouts line up as panels. */
+.subfigure-grid.three {
+  align-items: stretch;
+  gap: 1rem;
+}
+
+.subfigure-grid.three figure {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 240px;
+  padding: 0.75rem;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+}
+
+.subfigure-grid.three figure img {
+  max-height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+.subfigure-grid.three.figure-panel {
+  background: transparent;
+  padding: 0;
+}
+
+@media (max-width: 768px) {
+  .subfigure-grid.three figure {
+    height: auto;
+  }
+}
+
+.content .subfigure-grid figure,
+.content .subfigure-grid figure:not(:first-child) {
+  margin: 0;
+}
+
+.subfigure-grid.three {
+  margin-bottom: 1rem;
+}
+
+/* Issue -> module table: plain three-line (booktabs-like) table. */
+.content table.mapping-table {
+  margin: 1.5rem 0 1rem;
+  font-size: 0.95rem;
+  border-top: 2px solid #363636;
+  border-bottom: 2px solid #363636;
+}
+
+.content table.mapping-table th {
+  border-bottom: 1px solid #363636;
+  font-weight: 600;
+}
+
+.content table.mapping-table td,
+.content table.mapping-table th {
+  border-left: none;
+  border-right: none;
+  padding: 0.55em 0.75em;
+  vertical-align: top;
+}
+
+.content table.mapping-table tbody tr:not(:last-child) td {
+  border-bottom: 1px solid #ededed;
+}
+
+.content table.mapping-table td:first-child {
+  white-space: nowrap;
+}
+
+.content table.mapping-table td:nth-child(2) {
+  white-space: nowrap;
+}
+
+[data-theme='dark'] .content table.mapping-table,
+[data-theme='dark'] .content table.mapping-table th {
+  border-color: #d8d8d2;
+}
+
+[data-theme='dark'] .content table.mapping-table tbody tr:not(:last-child) td {
+  border-bottom-color: #44475a;
+}
